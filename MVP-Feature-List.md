@@ -40,6 +40,7 @@
 ## Ratings
 - Authenticated users may post a new rating along with their review
 - Any user (authenticated or not) may view the rating associated to a spot in each review
+- The owner of a review/rating may choose to change their rating
 - The rating is deleted along with the review.
 
 <br>
