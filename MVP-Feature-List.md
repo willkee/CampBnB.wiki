@@ -47,5 +47,7 @@
 ## BONUS: Google Maps API
 - As a bonus feature, an embedded Google Maps image will appear for each listing pointing the users to the exact location of the campground.
 
+<br>
+
 ## BONUS: Search Functionality 
 - As a bonus feature, users may search existing campgrounds by name or geographical area.
