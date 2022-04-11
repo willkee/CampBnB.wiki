@@ -14,24 +14,24 @@
 
 <br>
 
-## Listing
-- Authenticated users may create a new listing for a new campground
-- Any user (authenticated or not) may view existing campsites on the CampBnB platform
-- The owner of a listing may edit or update the details of their campground
-- The owner of a listing may delete their campground from the platform 
+## Spots
+- Authenticated users may create a new spot for a new campground
+- Any user (authenticated or not) may view existing spots on the CampBnB platform
+- The owner of a listing may edit or update the details of their spot
+- The owner of a listing may delete their spot from the platform 
 
 <br>
 
 ## Bookings
-- Authenticated users may create a new booking for an existing campground
+- Authenticated users may create a new booking for an existing spot
 - An authenticated user who has made a booking may view a list of their existing bookings (or simply a message that there are no existing bookings)
 - An authenticated user who has made a booking may delete their booking
 
 <br>
 
 ## Reviews
-- Authenticated users may post a new review to an existing campground
-- Any user (authenticated or not) may view a list of existing reviews for each campground
+- Authenticated users may post a new review to an existing spot
+- Any user (authenticated or not) may view a list of existing reviews for each spot
 - The owner of a review may choose to edit or update their existing review
 - The owner of a review may choose to delete their review
 
@@ -39,7 +39,7 @@
 
 ## Ratings
 - Authenticated users may post a new rating along with their review
-- Any user (authenticated or not) may view the rating associated to a campground in each review
+- Any user (authenticated or not) may view the rating associated to a spot in each review
 - The rating is deleted along with the review.
 
 <br>
@@ -50,4 +50,4 @@
 <br>
 
 ## BONUS: Search Functionality 
-- As a bonus feature, users may search existing campgrounds by name or geographical area.
+- As a bonus feature, users may search existing spots by name or geographical area.
