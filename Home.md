@@ -1,5 +1,7 @@
 # Welcome to the CampBnB wiki!
 
+![CampBnB logo](https://github.com/willkee/CampBnB/blob/main/frontend/public/images/logo_dark.png)
+
 This site will be based off of AirBnB.
 
 CampBnB is a site where users can view existing listings of campgrounds on the platform, as well as the ability to create, update and delete listings. Users may also book a campsite, view their bookings, and delete (or cancel) their existing booking. Users may also post a review with an associated rating to an existing campsite.
