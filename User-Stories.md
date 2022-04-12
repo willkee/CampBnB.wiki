@@ -28,8 +28,8 @@
 - As an authenticated owner of a rating/review, I want to be able to change the rating.
 - As an authenticated owner of a rating/review, deleting my review will also delete the rating.
 
-## Google Maps API
+## Bonus: Google Maps API
 - As any user (authenticated or not), I want to be able to see an embedded Google Maps image detailing the location of the campsite.
 
-## Search
+## Bonus: Search
 - As any user (authenticated or not), I want to be able to search the list of listings by name or city.
