@@ -14,6 +14,10 @@ The MVP Feature list will layout the features that will be provided within the s
 
 The database schema diagram with its associated data tables can be found here.
 
+## [User Stories](https://github.com/willkee/CampBnB/wiki/User-Stories)
+
+This page of the wiki will display a list of user stories for each feature.
+
 ## [API Routes](https://github.com/willkee/CampBnB/wiki/API-Routes)
 
 This page will layout the backend API routes that will dynamically render content as the user navigates around the page.
