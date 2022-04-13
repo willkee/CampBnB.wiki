@@ -27,7 +27,7 @@
 | long        | decimal(10, 6) |                       |
 | imageUrl    | varchar(2048)  | not null              |
 | type        | varchar(50)    | not null              |
-| price       | decimal(6, 2)  | not null              |
+| price       | integer        | not null              |
 | description | text           |                       |
 | capacity    | int            | not null              |
 | open        | boolean        | default: True         |
