@@ -25,6 +25,7 @@
 ## Bookings
 - Authenticated users may create a new booking for an existing spot
 - An authenticated user who has made a booking may view a list of their existing bookings (or simply a message that there are no existing bookings)
+- An authenticated user who has made a booking may change the number of people in the booking up to the capacity of the spot.
 - An authenticated user who has made a booking may delete their booking
 
 <br>
