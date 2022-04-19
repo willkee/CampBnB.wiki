@@ -2,14 +2,14 @@
 
 - As a new user to the site, I want to be able to sign up for a new account so I can make bookings or leave reviews, or create a new spot.
 - As an existing user, I want to be able to see that I'm logged in, view my user details, and make bookings or reviews, or create a new spot.
-- As an existing user, I want to be able to update my first and last name, or email address should any of these details change.
+- As an existing user, I want to be able to update my first and last name, or email address should any of these details change. (Note: As a demo user, I will not be able to update the email address).
 
 ## Spots
 
 - I want to be able to create a new spot as an authenticated user, entering the details of its price and location, enter an image from an external source.
-- As any user (authenticated or not), I want to be able to see a list of spots already on the platform
+- As any user (authenticated or not), I want to be able to see a list of spots already on the platform.
 - As an authenticated owner of a spot, I want to be able to update the details or attributes of my spot.
-- As an authenticated owner of a spot, I want to be able delete my spot only if there are no upcoming bookings.
+- As an authenticated owner of a spot, I want to be able delete my spot. If there are upcoming bookings, I will see a warning notifying me of this.
 
 ## Bookings
 - As an authenticated user, I want to be able to make a new booking for an existing spot that is accepting new bookings.
