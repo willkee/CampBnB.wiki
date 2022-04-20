@@ -14,6 +14,7 @@
 ## Bookings
 - As an authenticated user, I want to be able to make a new booking for an existing spot that is accepting new bookings.
 - As an authenticated user, I want to be able to see a list of bookings I have made (if applicable).
+- As an authenticated user who has made a booking, I want to be able to change the number of people in the booking, up to the maximum capacity of the spot. I will not be able to change the date in-place, but I can cancel and re-book.
 - As an authenticated user who has made a booking, I want to be able to delete (cancel) my booking.
 
 ## Reviews
