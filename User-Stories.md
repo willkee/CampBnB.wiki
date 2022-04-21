@@ -6,7 +6,7 @@
 
 ## Spots
 
-- I want to be able to create a new spot as an authenticated user, entering the details of its price and location, enter an image from an external source.
+- I want to be able to create a new spot as an authenticated user, entering the details of its price and location, and upload an image in jpeg, jpg, png, or gif format.
 - As any user (authenticated or not), I want to be able to see a list of spots already on the platform.
 - As an authenticated owner of a spot, I want to be able to update the details or attributes of my spot.
 - As an authenticated owner of a spot, I want to be able delete my spot. If there are upcoming bookings, I will see a warning notifying me of this.
