@@ -30,7 +30,7 @@
 
 <br>
 
-## Reviews
+## Future Development: Reviews
 - Authenticated users may post a new review to an existing spot
 - Any user (authenticated or not) may view a list of existing reviews for each spot
 - The owner of a review may choose to edit or update their existing review
@@ -38,7 +38,7 @@
 
 <br>
 
-## Ratings
+## Future Development: Ratings
 - Authenticated users may post a new rating along with their review
 - Any user (authenticated or not) may view the rating associated to a spot in each review
 - The owner of a review/rating may choose to change their rating
@@ -46,10 +46,10 @@
 
 <br>
 
-## BONUS: Google Maps API
+## Google Maps API
 - As a bonus feature, an embedded Google Maps image will appear for each listing pointing the users to the exact location of the campground.
 
 <br>
 
-## BONUS: Search Functionality 
+## BONUS (Future Development): Search Functionality 
 - As a bonus feature, users may search existing spots by name or geographical area.
