@@ -17,19 +17,19 @@
 - As an authenticated user who has made a booking, I want to be able to change the number of people in the booking, up to the maximum capacity of the spot. I will not be able to change the date in-place, but I can cancel and re-book.
 - As an authenticated user who has made a booking, I want to be able to delete (cancel) my booking.
 
-## Reviews
+## Future Development: Reviews
 - As an authenticated user, I want to be able to place a new review on an existing spot.
 - As any user (authenticated or not), I want to be able to see all reviews associated to each spot.
 - As an authenticated owner of a review, I want to be able to update the review text.
 - As an authenticated owner of a review, I want to be able to delete the review.
 
-## Ratings
+## Future Development: Ratings
 - As an authenticated user, I want to be able to place a rating along with my new review.
 - As any user (authenticated or not), I want to be able to see the rating in each review associated to each spot.
 - As an authenticated owner of a rating/review, I want to be able to change the rating.
 - As an authenticated owner of a rating/review, deleting my review will also delete the rating.
 
-## Bonus: Google Maps API
+## Google Maps API
 - As any user (authenticated or not), I want to be able to see an embedded Google Maps image detailing the location of the campsite.
 
 ## Bonus: Search
