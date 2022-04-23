@@ -10,6 +10,7 @@
 - As any user (authenticated or not), I want to be able to see a list of spots already on the platform.
 - As an authenticated owner of a spot, I want to be able to update the details or attributes of my spot.
 - As an authenticated owner of a spot, I want to be able delete my spot. If there are upcoming bookings, I will see a warning notifying me of this.
+- *** GOOGLE MAPS NOTE: Latitude/Longitude coordinates will take priority over street address if both street address and coordinates are properly entered.
 
 ## Bookings
 - As an authenticated user, I want to be able to make a new booking for an existing spot that is accepting new bookings.
