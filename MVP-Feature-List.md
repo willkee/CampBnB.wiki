@@ -48,6 +48,7 @@
 
 ## Google Maps API
 - As a bonus feature, an embedded Google Maps image will appear for each listing pointing the users to the exact location of the campground.
+- *** GOOGLE MAPS NOTE: Latitude/Longitude coordinates will take priority over street address if both street address and coordinates are properly entered.
 
 <br>
 
